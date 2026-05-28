@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "944987066822",
+    "firebase_url": "https://tramquantrac-f8f02-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tramquantrac-f8f02",
+    "storage_bucket": "tramquantrac-f8f02.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944987066822:android:56c52d6f758a03905622c7",
+        "android_client_info": {
+          "package_name": "com.example.tramquantrac"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMS54Hhmbj_OqZaujto4pkep6BLmB28k0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
